@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T17:07:49.574144+00:00",
+  "last_updated": "2026-11-28T22:45:32.610086+00:00",
   "total_products": 1571,
   "products": {
     "QMAFI001": {
@@ -893,10 +893,10 @@
     "QABSO011": {
       "name": "The New Frontier (DC Absolute)",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 1119,
       "url": "https://tiendapanini.com.mx/the-new-frontier-dc-absolute",
-      "updated_at": "2026-11-28T17:07:49.572752+00:00"
+      "updated_at": "2026-11-28T22:45:32.608373+00:00"
     },
     "QSPNO004V": {
       "name": "Spider Man Noir  #4 Variante",
