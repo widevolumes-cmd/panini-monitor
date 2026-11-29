@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T22:45:32.610086+00:00",
+  "last_updated": "2026-11-29T03:20:16.333013+00:00",
   "total_products": 1571,
   "products": {
     "QMAFI001": {
@@ -165,10 +165,10 @@
     "BUNDLE005554A1BX1": {
       "name": "Colección Avengers Doomsday Movie. Álbum pasta suave con 4 sobres + Caja 50 sobres",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 1209,
       "url": "https://tiendapanini.com.mx/coleccion-avengers-doomsday-movie-album-pasta-suave-con-4-sobres-caja-50-sobres",
-      "updated_at": "2026-11-28T17:07:49.572752+00:00"
+      "updated_at": "2026-11-29T03:20:16.331992+00:00"
     },
     "QASGA004": {
       "name": "Absolute Green Arrow #4",
@@ -357,10 +357,10 @@
     "005554BOX50MX": {
       "name": "Colección Avengers Doomsday Movie. Caja 50 Sobres",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 1100,
       "url": "https://tiendapanini.com.mx/coleccion-avengers-doomsday-movie-caja-50-sobres",
-      "updated_at": "2026-11-28T17:07:49.572752+00:00"
+      "updated_at": "2026-11-29T03:20:16.331992+00:00"
     },
     "005554BLIMX": {
       "name": "Colección Avengers Doomsday Movie. Álbumpasta Suave + 4 Sobres",
@@ -893,10 +893,10 @@
     "QABSO011": {
       "name": "The New Frontier (DC Absolute)",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 1119,
       "url": "https://tiendapanini.com.mx/the-new-frontier-dc-absolute",
-      "updated_at": "2026-11-28T22:45:32.608373+00:00"
+      "updated_at": "2026-11-29T03:20:16.331992+00:00"
     },
     "QSPNO004V": {
       "name": "Spider Man Noir  #4 Variante",
