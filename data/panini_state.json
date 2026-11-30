@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T02:15:56.575069+00:00",
+  "last_updated": "2026-11-30T11:52:14.681219+00:00",
   "total_products": 1571,
   "products": {
     "QMAFI001": {
@@ -3037,10 +3037,10 @@
     "QDCHU004": {
       "name": "Batman Hush Special Edition",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/batman-hush-special-edition",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-11-30T11:52:14.679718+00:00"
     },
     "QDCOM019": {
       "name": "Dark Knights Metal (DC Omnibus)",
@@ -3333,10 +3333,10 @@
     "QEVEN015": {
       "name": "Brightest Day Vol.02",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 609,
       "url": "https://tiendapanini.com.mx/brightest-day-vol02",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-11-30T11:52:14.679718+00:00"
     },
     "QMMUS048": {
       "name": "Nick Fury Vs Shield (Marvel Must Have)",
@@ -3541,10 +3541,10 @@
     "QASPI037": {
       "name": "The Amazing Spider-Man Vol.37",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/the-amazing-spider-man-vol37",
-      "updated_at": "2026-11-25T23:12:31.290544+00:00"
+      "updated_at": "2026-11-30T11:52:14.679718+00:00"
     },
     "QASGL001V1": {
       "name": "Absolute Green Lantern Vol.1(Portada Variante Connecting)",
@@ -4061,10 +4061,10 @@
     "QASDC005": {
       "name": "Absolute Batman #05",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/absolute-batman-05",
-      "updated_at": "2026-11-30T02:15:56.574015+00:00"
+      "updated_at": "2026-11-30T11:52:14.679718+00:00"
     },
     "QDCHU002": {
       "name": "Hush 2 #02",
