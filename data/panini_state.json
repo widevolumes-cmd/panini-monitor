@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T17:30:07.983573+00:00",
+  "last_updated": "2026-12-02T14:36:00.912601+00:00",
   "total_products": 1571,
   "products": {
     "QMAFI001": {
@@ -229,10 +229,10 @@
     "QDCPK018": {
       "name": "Sandman Preludios Nocturnos (DC Pocket)",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 249,
       "url": "https://tiendapanini.com.mx/sandman-preludios-nocturnos-dc-pocket",
-      "updated_at": "2026-11-02T08:58:11.833444+00:00"
+      "updated_at": "2026-12-02T14:36:00.909589+00:00"
     },
     "QICHK005": {
       "name": "Incredible Hulk Vol.5",
@@ -4061,10 +4061,10 @@
     "QASDC005": {
       "name": "Absolute Batman #05",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/absolute-batman-05",
-      "updated_at": "2026-12-01T01:13:06.140007+00:00"
+      "updated_at": "2026-12-02T14:36:00.909589+00:00"
     },
     "QDCHU002": {
       "name": "Hush 2 #02",
@@ -6013,10 +6013,10 @@
     "QBVIN018": {
       "name": "Batman / Dredd",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 579,
       "url": "https://tiendapanini.com.mx/batman-dredd",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-02T14:36:00.909589+00:00"
     },
     "QBRBD003": {
       "name": "Blood Hunt: Red Band #03",
@@ -8213,10 +8213,10 @@
     "QOAMA020": {
       "name": "New X-Men De Grant Morrison (Marvel Omnibus)",
       "publisher": "Marvel Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 1693,
       "url": "https://tiendapanini.com.mx/new-x-men-de-grant-morrison-marvel-omnibus",
-      "updated_at": "2026-12-01T01:13:06.140007+00:00"
+      "updated_at": "2026-12-02T14:36:00.909589+00:00"
     },
     "QSTRG001PACK": {
       "name": "Dr. Strange Pack",
@@ -8637,10 +8637,10 @@
     "QDLUX004": {
       "name": "Joker De Bryan Azzarello Y Lee Bermejo",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 343,
       "url": "https://tiendapanini.com.mx/joker-de-bryan-azzarello-y-lee-bermejo",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-02T14:36:00.909589+00:00"
     },
     "QDCSU008": {
       "name": "Superman: Superman Vol.02 - El Encadenado",
@@ -9981,10 +9981,10 @@
     "QLABD003": {
       "name": "Punk Rock Jesus",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 613,
       "url": "https://tiendapanini.com.mx/punk-rock-jesus",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-02T14:36:00.909589+00:00"
     },
     "QMMUS019": {
       "name": "Planet Hulk (Marvel Must Have)",
@@ -10869,10 +10869,10 @@
     "QOAMA006": {
       "name": "Punisher De Garth Ennis (Marvel Omnibus)",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 1999,
       "url": "https://tiendapanini.com.mx/punisher-de-garth-ennis-marvel-omnibus",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-02T14:36:00.909589+00:00"
     },
     "QNSSM001": {
       "name": "Non Stop Spider-Man",
