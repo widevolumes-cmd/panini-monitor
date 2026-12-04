@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T16:51:38.242733+00:00",
+  "last_updated": "2026-12-04T09:07:28.006156+00:00",
   "total_products": 1571,
   "products": {
     "QMAFI001": {
@@ -165,10 +165,10 @@
     "BUNDLE005554A1BX1": {
       "name": "Colección Avengers Doomsday Movie. Álbum pasta suave con 4 sobres + Caja 50 sobres",
       "publisher": "Marvel Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 1209,
       "url": "https://tiendapanini.com.mx/coleccion-avengers-doomsday-movie-album-pasta-suave-con-4-sobres-caja-50-sobres",
-      "updated_at": "2026-11-29T03:20:16.331992+00:00"
+      "updated_at": "2026-12-04T09:07:28.004972+00:00"
     },
     "QASGA004": {
       "name": "Absolute Green Arrow #4",
@@ -3165,10 +3165,10 @@
     "QWLVE007": {
       "name": "Wolverine (2024) Vol.7",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 159,
       "url": "https://tiendapanini.com.mx/wolverine-2024-vol7",
-      "updated_at": "2026-11-18T09:08:03.072258+00:00"
+      "updated_at": "2026-12-04T09:07:28.004972+00:00"
     },
     "QAVEN037": {
       "name": "Avengers #37",
@@ -4061,10 +4061,10 @@
     "QASDC005": {
       "name": "Absolute Batman #05",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/absolute-batman-05",
-      "updated_at": "2026-12-02T14:36:00.909589+00:00"
+      "updated_at": "2026-12-04T09:07:28.004972+00:00"
     },
     "QDCHU002": {
       "name": "Hush 2 #02",
@@ -4782,7 +4782,7 @@
       "name": "Long Halloween (DC Pocket)",
       "publisher": "DC Comics",
       "stock_status": "IN_STOCK",
-      "price": 239,
+      "price": 291,
       "url": "https://tiendapanini.com.mx/long-halloween-dc-pocket",
       "updated_at": "2026-11-26T05:09:59.087362+00:00"
     },
@@ -4942,7 +4942,7 @@
       "name": "DC X Sonic",
       "publisher": "DC Comics",
       "stock_status": "IN_STOCK",
-      "price": 139,
+      "price": 179,
       "url": "https://tiendapanini.com.mx/dc-x-sonic",
       "updated_at": "2026-11-26T05:09:59.087362+00:00"
     },
@@ -6862,7 +6862,7 @@
       "name": "Supergirl: La Mujer Del Mañana (DC Pocket)",
       "publisher": "DC Comics",
       "stock_status": "IN_STOCK",
-      "price": 239,
+      "price": 251,
       "url": "https://tiendapanini.com.mx/supergirl-la-mujer-del-manana-dc-pocket",
       "updated_at": "2026-11-26T05:09:59.087362+00:00"
     },
@@ -12221,10 +12221,10 @@
     "QXMEN007": {
       "name": "X-MEN (2023) VOL.07",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 259,
       "url": "https://tiendapanini.com.mx/x-men-2023-vol07",
-      "updated_at": "2026-11-19T17:40:51.794278+00:00"
+      "updated_at": "2026-12-04T09:07:28.004972+00:00"
     },
     "QPRID001": {
       "name": "MARVEL PRIDE",
