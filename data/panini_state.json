@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T21:31:23.505448+00:00",
+  "last_updated": "2026-12-07T02:52:26.452588+00:00",
   "total_products": 1571,
   "products": {
     "QMAFI001": {
@@ -10285,10 +10285,10 @@
     "QPENS001": {
       "name": "Batman/Superman: Public Enemies",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 379,
       "url": "https://tiendapanini.com.mx/batman-superman-public-enemies",
-      "updated_at": "2026-12-06T13:40:58.082490+00:00"
+      "updated_at": "2026-12-07T02:52:26.450729+00:00"
     },
     "QBMIN006": {
       "name": "Batman: One Bad Day Vol.06",
