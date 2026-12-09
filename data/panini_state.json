@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T13:41:37.886604+00:00",
+  "last_updated": "2026-12-09T00:22:37.026734+00:00",
   "total_products": 1576,
   "products": {
     "QSPPA009": {
@@ -733,10 +733,10 @@
     "QABSM002": {
       "name": "Absolute Superman #2 TPB",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 279,
       "url": "https://tiendapanini.com.mx/absolute-superman-2-tpb",
-      "updated_at": "2026-11-27T17:22:55.111400+00:00"
+      "updated_at": "2026-12-09T00:22:37.025441+00:00"
     },
     "QXMNN013": {
       "name": "X-Men Vol.13",
@@ -8149,10 +8149,10 @@
     "QHULK001PACK": {
       "name": "Hulk De Donny Cates  Pack",
       "publisher": "Marvel Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 295,
       "url": "https://tiendapanini.com.mx/hulk-de-donny-cates-pack",
-      "updated_at": "2026-12-08T13:41:37.878506+00:00"
+      "updated_at": "2026-12-09T00:22:37.025441+00:00"
     },
     "QDCOM010": {
       "name": "Gotham Central (DC Omnibus)",
