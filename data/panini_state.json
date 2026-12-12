@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T08:34:24.309327+00:00",
+  "last_updated": "2026-12-12T01:53:28.489067+00:00",
   "total_products": 1576,
   "products": {
     "QSPPA009": {
@@ -5053,10 +5053,10 @@
     "QDCCS001V2": {
       "name": "Deadpool / Batman #1 (variante 2)",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 159,
       "url": "https://tiendapanini.com.mx/deadpool-batman-1-variante-2",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-12T01:53:28.487931+00:00"
     },
     "QDCCS001V1": {
       "name": "Deadpool / Batman #1 (variante 1)",
