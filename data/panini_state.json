@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T16:34:46.373409+00:00",
+  "last_updated": "2026-12-13T06:37:33.132013+00:00",
   "total_products": 1576,
   "products": {
     "QSPPA009": {
@@ -3597,10 +3597,10 @@
     "QASDC006": {
       "name": "Absolute Batman Vol.6",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/absolute-batman-vol6",
-      "updated_at": "2026-11-25T23:12:31.290544+00:00"
+      "updated_at": "2026-12-13T06:37:33.130417+00:00"
     },
     "QASFL001V": {
       "name": "Absolute FlashVol.1 (Portada Variante Connecting)",
@@ -4205,10 +4205,10 @@
     "QDCCS002": {
       "name": "Batman / Deadpool #1",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 139,
       "url": "https://tiendapanini.com.mx/batman-deadpool-1",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-13T06:37:33.130417+00:00"
     },
     "QDCCS002V2": {
       "name": "Batman / Deadpool #1 (Variante De Ryan Sook)",
