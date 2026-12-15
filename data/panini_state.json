@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T10:01:57.211595+00:00",
+  "last_updated": "2026-12-15T07:35:49.737276+00:00",
   "total_products": 1576,
   "products": {
     "QSPPA009": {
@@ -93,10 +93,10 @@
     "QDLUX017": {
       "name": "Treasury Edition 50 Aniversario Superman Vs The Amazing Spider-Man",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 373,
       "url": "https://tiendapanini.com.mx/treasury-edition-50-aniversario-superman-vs-the-amazing-spider-man",
-      "updated_at": "2026-11-20T11:31:56.453406+00:00"
+      "updated_at": "2026-12-15T07:35:49.735712+00:00"
     },
     "QJLUT011": {
       "name": "Justice League Unlimited #11",
@@ -1093,10 +1093,10 @@
     "QAVEN043": {
       "name": "Avengers #43",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/avengers-43",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-15T07:35:49.735712+00:00"
     },
     "QFLAS010": {
       "name": "Flash #5",
@@ -1765,10 +1765,10 @@
     "QAWMM006": {
       "name": "Absolute Martian Manhunter Vol.6",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/absolute-martian-manhunter-vol6",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-15T07:35:49.735712+00:00"
     },
     "QBRYO009": {
       "name": "Batman & Robin Year One #09",
@@ -4869,10 +4869,10 @@
     "QMVSC015": {
       "name": "Marvel Vs Capcom: Uncannny X-Men #13",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 119,
       "url": "https://tiendapanini.com.mx/marvel-vs-capcom-uncannny-x-men-13",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-15T07:35:49.735712+00:00"
     },
     "QRETR018": {
       "name": "Marvel Super Heroes Secret Wars Battleworld (Marvel Retropick)",
@@ -5581,18 +5581,18 @@
     "QMVSC005": {
       "name": "Marvel Vs Capcom: X-Men 8",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 119,
       "url": "https://tiendapanini.com.mx/marvel-vs-capcom-x-men-8",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-15T07:35:49.735712+00:00"
     },
     "QMVSC004": {
       "name": "Marvel Vs Capcom: Wolverine #4",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 119,
       "url": "https://tiendapanini.com.mx/marvel-vs-capcom-wolverine-4",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-15T07:35:49.735712+00:00"
     },
     "QMVSC003": {
       "name": "Marvel Vs Capcom: Infinity Watch #1",
