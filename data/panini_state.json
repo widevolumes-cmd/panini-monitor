@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T19:58:57.312266+00:00",
+  "last_updated": "2026-12-17T23:29:51.421725+00:00",
   "total_products": 1576,
   "products": {
     "QSPPA009": {
@@ -4261,10 +4261,10 @@
     "QJLGZ001": {
       "name": "Justice League Vs Godzilla Vs Kong",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 479,
       "url": "https://tiendapanini.com.mx/justice-league-vs-godzilla-vs-kong",
-      "updated_at": "2026-12-17T19:58:57.310107+00:00"
+      "updated_at": "2026-12-17T23:29:51.420652+00:00"
     },
     "QLUCF007": {
       "name": "Lucifer Vol.07",
@@ -4317,10 +4317,10 @@
     "QASWW004": {
       "name": "Absolute Wonder Woman #04",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/absolute-wonder-woman-04",
-      "updated_at": "2026-12-17T19:58:57.310107+00:00"
+      "updated_at": "2026-12-17T23:29:51.420652+00:00"
     },
     "QASPI035": {
       "name": "The Amazing Spider-Man #35",
@@ -4941,10 +4941,10 @@
     "QOAMA030": {
       "name": "Ultimate Spider-Man Vol.03 (Marvel Omnibus)",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 1959,
       "url": "https://tiendapanini.com.mx/ultimate-spider-man-vol03-marvel-omnibus",
-      "updated_at": "2026-12-17T19:58:57.310107+00:00"
+      "updated_at": "2026-12-17T23:29:51.420652+00:00"
     },
     "QBTMA025": {
       "name": "Batman #25",
@@ -7069,10 +7069,10 @@
     "QDCOM012": {
       "name": "Batman No Man's Land Vol.01 (DC Omnibus)",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 1723,
       "url": "https://tiendapanini.com.mx/batman-no-mans-land-vol01-dc-omnibus",
-      "updated_at": "2026-12-08T13:41:37.878506+00:00"
+      "updated_at": "2026-12-17T23:29:51.420652+00:00"
     },
     "QAVEN025": {
       "name": "Avengers #25",
