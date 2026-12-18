@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T23:29:51.421725+00:00",
+  "last_updated": "2026-12-18T02:39:07.317417+00:00",
   "total_products": 1576,
   "products": {
     "QSPPA009": {
@@ -7069,10 +7069,10 @@
     "QDCOM012": {
       "name": "Batman No Man's Land Vol.01 (DC Omnibus)",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 1723,
       "url": "https://tiendapanini.com.mx/batman-no-mans-land-vol01-dc-omnibus",
-      "updated_at": "2026-12-17T23:29:51.420652+00:00"
+      "updated_at": "2026-12-18T02:39:07.316219+00:00"
     },
     "QAVEN025": {
       "name": "Avengers #25",
