@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T21:45:36.585921+00:00",
+  "last_updated": "2026-12-20T00:08:50.789807+00:00",
   "total_products": 1612,
   "products": {
     "QBRYO012": {
@@ -445,10 +445,10 @@
     "QASTA005": {
       "name": "One World Under Doom TPB",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 299,
       "url": "https://tiendapanini.com.mx/one-world-under-doom-tpb",
-      "updated_at": "2026-12-19T21:45:36.583985+00:00"
+      "updated_at": "2026-12-20T00:08:50.788521+00:00"
     },
     "QDCSU020": {
       "name": "SUPERMAN VOL. 8 DC K.O.",
@@ -5533,10 +5533,10 @@
     "QULTX002": {
       "name": "Ultimate X-Men Vol.02",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 179,
       "url": "https://tiendapanini.com.mx/ultimate-x-men-vol02",
-      "updated_at": "2026-12-19T21:45:36.583985+00:00"
+      "updated_at": "2026-12-20T00:08:50.788521+00:00"
     },
     "QSRNG002": {
       "name": "Spider-Man Reign Vol.02",
@@ -7357,10 +7357,10 @@
     "QDCOM012": {
       "name": "Batman No Man's Land Vol.01 (DC Omnibus)",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 1723,
       "url": "https://tiendapanini.com.mx/batman-no-mans-land-vol01-dc-omnibus",
-      "updated_at": "2026-12-19T21:45:36.583985+00:00"
+      "updated_at": "2026-12-20T00:08:50.788521+00:00"
     },
     "QAVEN025": {
       "name": "Avengers #25",
