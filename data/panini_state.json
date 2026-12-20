@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T19:49:12.858296+00:00",
+  "last_updated": "2026-12-20T22:54:22.098832+00:00",
   "total_products": 1612,
   "products": {
     "QBRYO012": {
@@ -4325,10 +4325,10 @@
     "QBTMA028": {
       "name": "Batman #28",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/batman-28",
-      "updated_at": "2026-12-20T19:49:12.856972+00:00"
+      "updated_at": "2026-12-20T22:54:22.095703+00:00"
     },
     "Q100B005": {
       "name": "100 Bullets Vol.05",
@@ -4781,10 +4781,10 @@
     "QMVSC019": {
       "name": "Marvel Vs Capcom: X-Men #15",
       "publisher": "Marvel Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 119,
       "url": "https://tiendapanini.com.mx/marvel-vs-capcom-x-men-15",
-      "updated_at": "2026-12-20T19:49:12.856972+00:00"
+      "updated_at": "2026-12-20T22:54:22.095703+00:00"
     },
     "QMMUS044": {
       "name": "Thor Resurrection (Marvel Must Have)",
@@ -4885,10 +4885,10 @@
     "QMVSC018": {
       "name": "Marvel Vs Capcom: X-Force #10",
       "publisher": "Marvel Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 119,
       "url": "https://tiendapanini.com.mx/marvel-vs-capcom-x-force-10",
-      "updated_at": "2026-12-20T19:49:12.856972+00:00"
+      "updated_at": "2026-12-20T22:54:22.095703+00:00"
     },
     "QMVSC020": {
       "name": "Marvel Vs Capcom: Wolverine And Kitty Pryde #1",
@@ -5493,10 +5493,10 @@
     "QXMNN001": {
       "name": "X-Men Vol.01",
       "publisher": "Marvel Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 159,
       "url": "https://tiendapanini.com.mx/x-men-vol01",
-      "updated_at": "2026-12-20T19:49:12.856972+00:00"
+      "updated_at": "2026-12-20T22:54:22.095703+00:00"
     },
     "QMVSC007": {
       "name": "Marvel Vs Capcom: Captain America #16",
@@ -5605,10 +5605,10 @@
     "QLANT006": {
       "name": "Green Lantern Vol.06",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 149,
       "url": "https://tiendapanini.com.mx/green-lantern-vol06",
-      "updated_at": "2026-12-20T19:49:12.856972+00:00"
+      "updated_at": "2026-12-20T22:54:22.095703+00:00"
     },
     "QEVEN012": {
       "name": "President Lex",
@@ -6325,10 +6325,10 @@
     "QABPW005": {
       "name": "Absolute Power #04",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/absolute-power-04",
-      "updated_at": "2026-12-20T19:49:12.856972+00:00"
+      "updated_at": "2026-12-20T22:54:22.095703+00:00"
     },
     "QBVIN018": {
       "name": "Batman / Dredd",
@@ -6477,10 +6477,10 @@
     "QDCNI007": {
       "name": "Nightwing Vol.07",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 219,
       "url": "https://tiendapanini.com.mx/nightwing-vol07",
-      "updated_at": "2026-12-20T19:49:12.856972+00:00"
+      "updated_at": "2026-12-20T22:54:22.095703+00:00"
     },
     "QBSUP021": {
       "name": "Batman / Superman World's Finest #21",
@@ -7301,10 +7301,10 @@
     "QDCNI006": {
       "name": "Nightwing Vol.06",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 199,
       "url": "https://tiendapanini.com.mx/nightwing-vol06",
-      "updated_at": "2026-12-20T19:49:12.856972+00:00"
+      "updated_at": "2026-12-20T22:54:22.095703+00:00"
     },
     "QBTMA019": {
       "name": "Batman #19",
@@ -8253,10 +8253,10 @@
     "QSDUV001": {
       "name": "Sandman Presents: Hellblazer Vol.01",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 239,
       "url": "https://tiendapanini.com.mx/sandman-presents-hellblazer-vol01",
-      "updated_at": "2026-12-20T19:49:12.856972+00:00"
+      "updated_at": "2026-12-20T22:54:22.095703+00:00"
     },
     "QSWTC001": {
       "name": "Scarlet Witch Vol.01",
@@ -8861,10 +8861,10 @@
     "QDCPK004": {
       "name": "Batman: Hush (DC Pocket)",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 229,
       "url": "https://tiendapanini.com.mx/batman-hush-dc-pocket",
-      "updated_at": "2026-12-20T19:49:12.856972+00:00"
+      "updated_at": "2026-12-20T22:54:22.095703+00:00"
     },
     "QMVIN012": {
       "name": "Spider-Man 2099 Vol.03 (Marvel Vintage)",
@@ -11053,10 +11053,10 @@
     "QBTMA006": {
       "name": "Batman #06",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 79,
       "url": "https://tiendapanini.com.mx/batman-06",
-      "updated_at": "2026-12-20T19:49:12.856972+00:00"
+      "updated_at": "2026-12-20T22:54:22.095703+00:00"
     },
     "QBMIN005": {
       "name": "Batman: One Bad Day Vol.05",
@@ -11525,10 +11525,10 @@
     "QHELLB001": {
       "name": "Hellblazer De Garth Ennis Vol.01",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 499,
       "url": "https://tiendapanini.com.mx/hellblazer-de-garth-ennis-vol01",
-      "updated_at": "2026-12-20T19:49:12.856972+00:00"
+      "updated_at": "2026-12-20T22:54:22.095703+00:00"
     },
     "QJLLS001": {
       "name": "Justice League Vs Legion Of Superheroes",
@@ -11773,10 +11773,10 @@
     "QBVIN002": {
       "name": "BATMAN: A DEATH IN THE FAMILY",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 499,
       "url": "https://tiendapanini.com.mx/batman-a-death-in-the-family",
-      "updated_at": "2026-12-20T19:49:12.856972+00:00"
+      "updated_at": "2026-12-20T22:54:22.095703+00:00"
     },
     "QCAIM001": {
       "name": "CAPITÁN AMÉRICA / IRON MAN: LA ARMADURA Y EL ESCUDO",
