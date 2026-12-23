@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T06:39:20.086638+00:00",
+  "last_updated": "2026-12-23T14:22:25.871324+00:00",
   "total_products": 1612,
   "products": {
     "QBRYO012": {
@@ -445,10 +445,10 @@
     "QASTA005": {
       "name": "One World Under Doom TPB",
       "publisher": "Marvel Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 299,
       "url": "https://tiendapanini.com.mx/one-world-under-doom-tpb",
-      "updated_at": "2026-12-20T00:08:50.788521+00:00"
+      "updated_at": "2026-12-23T14:22:25.869661+00:00"
     },
     "QDCSU020": {
       "name": "SUPERMAN VOL. 8 DC K.O.",
@@ -2837,10 +2837,10 @@
     "QASSM009": {
       "name": "Absolute Superman Vol.9",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/absolute-superman-vol9",
-      "updated_at": "2026-12-19T08:32:28.341984+00:00"
+      "updated_at": "2026-12-23T14:22:25.869661+00:00"
     },
     "QASPI040": {
       "name": "The Amazing Spider-Man #40",
@@ -2917,10 +2917,10 @@
     "QICHK004": {
       "name": "Incredible Hulk Vol.4",
       "publisher": "Marvel Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 189,
       "url": "https://tiendapanini.com.mx/incredible-hulk-vol4",
-      "updated_at": "2026-12-21T08:28:13.413176+00:00"
+      "updated_at": "2026-12-23T14:22:25.869661+00:00"
     },
     "QDCPR004": {
       "name": "DC Pride 2025  Anhelos Del Corazón",
@@ -3325,10 +3325,10 @@
     "QASPI039": {
       "name": "The Amazing Spider-Man #39",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/the-amazing-spider-man-39",
-      "updated_at": "2026-12-05T08:30:38.836675+00:00"
+      "updated_at": "2026-12-23T14:22:25.869661+00:00"
     },
     "QLANT008": {
       "name": "Green Lantern Vol.8",
@@ -3613,10 +3613,10 @@
     "QDCOM018": {
       "name": "Justice League By Geoff Johns Vol.02 (DC Omnibus)",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 1923,
       "url": "https://tiendapanini.com.mx/justice-league-by-geoff-johns-vol02-dc-omnibus",
-      "updated_at": "2026-12-21T08:28:13.413176+00:00"
+      "updated_at": "2026-12-23T14:22:25.869661+00:00"
     },
     "QMVIN029": {
       "name": "Untold Tales Of Spider-Man Vol.1",
@@ -3797,10 +3797,10 @@
     "QAWMM001V1": {
       "name": "Absolute Martian Manhunter Vol.1 (Variante Connecting)",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 149,
       "url": "https://tiendapanini.com.mx/absolute-martian-manhunter-vol1-variante-connecting",
-      "updated_at": "2026-12-03T16:51:38.237071+00:00"
+      "updated_at": "2026-12-23T14:22:25.869661+00:00"
     },
     "QBSUP029": {
       "name": "Batman / Superman World's Finest Vol.29",
@@ -4293,10 +4293,10 @@
     "QDOOM001": {
       "name": "One World Under Doom  #01",
       "publisher": "Marvel Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/one-world-under-doom-01",
-      "updated_at": "2026-12-21T18:09:05.651511+00:00"
+      "updated_at": "2026-12-23T14:22:25.869661+00:00"
     },
     "QEVEN014": {
       "name": "Brightest Day Vol.01",
@@ -12645,10 +12645,10 @@
     "QMMUS003": {
       "name": "SPIDER-MAN: SPIDER-VERSE (MARVEL MUST HAVE)",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 409,
       "url": "https://tiendapanini.com.mx/spider-man-spider-verse-marvel-must-have",
-      "updated_at": "2026-12-08T02:38:27.559356+00:00"
+      "updated_at": "2026-12-23T14:22:25.869661+00:00"
     },
     "QXMEN005": {
       "name": "X-MEN (2023) VOL.05",
@@ -12797,10 +12797,10 @@
     "QASPI002": {
       "name": "THE AMAZING SPIDER-MAN (2023) #02",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 79,
       "url": "https://tiendapanini.com.mx/the-amazing-spider-man-2023-02",
-      "updated_at": "2026-11-25T14:20:31.863857+00:00"
+      "updated_at": "2026-12-23T14:22:25.869661+00:00"
     },
     "QALPH001": {
       "name": "Marvel Alpha",
