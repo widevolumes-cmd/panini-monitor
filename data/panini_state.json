@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T06:22:45.253594+00:00",
+  "last_updated": "2026-12-24T14:14:15.264583+00:00",
   "total_products": 1612,
   "products": {
     "QBRYO012": {
@@ -5837,10 +5837,10 @@
     "QBVIN019": {
       "name": "Batman: Bruce Wayne Fugitive Vol.01",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 639,
       "url": "https://tiendapanini.com.mx/batman-bruce-wayne-fugitive-vol01",
-      "updated_at": "2026-12-21T08:28:13.413176+00:00"
+      "updated_at": "2026-12-24T14:14:15.262675+00:00"
     },
     "QFFHC004": {
       "name": "Fantastic Four Hickman Collection Vol.04",
