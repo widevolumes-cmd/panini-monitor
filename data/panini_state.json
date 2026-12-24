@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T20:05:21.221211+00:00",
+  "last_updated": "2026-12-24T00:13:40.472799+00:00",
   "total_products": 1612,
   "products": {
     "QBRYO012": {
@@ -4293,10 +4293,10 @@
     "QDOOM001": {
       "name": "One World Under Doom  #01",
       "publisher": "Marvel Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/one-world-under-doom-01",
-      "updated_at": "2026-12-23T20:05:21.218952+00:00"
+      "updated_at": "2026-12-24T00:13:40.471439+00:00"
     },
     "QEVEN014": {
       "name": "Brightest Day Vol.01",
