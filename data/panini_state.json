@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T20:01:34.110359+00:00",
+  "last_updated": "2026-12-25T00:08:10.087369+00:00",
   "total_products": 1612,
   "products": {
     "QBRYO012": {
@@ -477,10 +477,10 @@
     "QINTR005": {
       "name": "Inmortal Thor Vol.5",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 179,
       "url": "https://tiendapanini.com.mx/inmortal-thor-vol5",
-      "updated_at": "2026-12-24T20:01:34.107329+00:00"
+      "updated_at": "2026-12-25T00:08:10.085967+00:00"
     },
     "BUNDLE005554A1BX1": {
       "name": "Colección Avengers Doomsday Movie. Álbum pasta suave con 4 sobres + Caja 50 sobres",
@@ -1613,10 +1613,10 @@
     "QJLGZ002": {
       "name": "Justice League Vs Godzilla Vs Kong",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 419,
       "url": "https://tiendapanini.com.mx/justice-league-vs-godzilla-vs-kong-qjlgz002",
-      "updated_at": "2026-12-24T20:01:34.107329+00:00"
+      "updated_at": "2026-12-25T00:08:10.085967+00:00"
     },
     "QPKBT005PACK": {
       "name": "Pack Surprise Batman 5",
