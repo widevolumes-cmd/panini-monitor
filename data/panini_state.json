@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T03:17:28.360649+00:00",
+  "last_updated": "2026-12-26T10:20:07.101577+00:00",
   "total_products": 1612,
   "products": {
     "QBRYO012": {
@@ -2853,10 +2853,10 @@
     "QAWMM004": {
       "name": "Absolute Martian Manhunter Vol.4",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/absolute-martian-manhunter-vol4",
-      "updated_at": "2026-12-07T12:45:17.099060+00:00"
+      "updated_at": "2026-12-26T10:20:07.099992+00:00"
     },
     "QCTWM004": {
       "name": "Catwoman Vol.4",
@@ -5941,10 +5941,10 @@
     "QAVEN030": {
       "name": "Avengers #30",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/avengers-30",
-      "updated_at": "2026-12-25T23:28:37.244508+00:00"
+      "updated_at": "2026-12-26T10:20:07.099992+00:00"
     },
     "QWWOM005": {
       "name": "Wonder Woman Vol.03",
@@ -9725,10 +9725,10 @@
     "QEVEN005": {
       "name": "Infinite Crisis",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 439,
       "url": "https://tiendapanini.com.mx/infinite-crisis",
-      "updated_at": "2026-12-26T03:17:28.358738+00:00"
+      "updated_at": "2026-12-26T10:20:07.099992+00:00"
     },
     "QEVENT005": {
       "name": "Hulk / Thor: Banner Of War",
