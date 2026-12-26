@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T23:28:37.246609+00:00",
+  "last_updated": "2026-12-26T03:17:28.360649+00:00",
   "total_products": 1612,
   "products": {
     "QBRYO012": {
@@ -445,10 +445,10 @@
     "QASTA005": {
       "name": "One World Under Doom TPB",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 299,
       "url": "https://tiendapanini.com.mx/one-world-under-doom-tpb",
-      "updated_at": "2026-12-25T23:28:37.244508+00:00"
+      "updated_at": "2026-12-26T03:17:28.358738+00:00"
     },
     "QDCSU020": {
       "name": "SUPERMAN VOL. 8 DC K.O.",
@@ -3349,10 +3349,10 @@
     "QBTMA031": {
       "name": "Batman #31",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/batman-31",
-      "updated_at": "2026-12-25T23:28:37.244508+00:00"
+      "updated_at": "2026-12-26T03:17:28.358738+00:00"
     },
     "QDCHU004": {
       "name": "Batman Hush Special Edition",
@@ -9725,10 +9725,10 @@
     "QEVEN005": {
       "name": "Infinite Crisis",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 439,
       "url": "https://tiendapanini.com.mx/infinite-crisis",
-      "updated_at": "2026-12-25T19:18:45.424067+00:00"
+      "updated_at": "2026-12-26T03:17:28.358738+00:00"
     },
     "QEVENT005": {
       "name": "Hulk / Thor: Banner Of War",
