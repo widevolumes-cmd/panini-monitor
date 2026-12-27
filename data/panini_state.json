@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T11:26:04.919909+00:00",
+  "last_updated": "2026-12-27T17:28:39.327264+00:00",
   "total_products": 1612,
   "products": {
     "QBRYO012": {
@@ -5845,10 +5845,10 @@
     "QFFHC004": {
       "name": "Fantastic Four Hickman Collection Vol.04",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 369,
       "url": "https://tiendapanini.com.mx/fantastic-four-hickman-collection-vol04",
-      "updated_at": "2026-12-03T16:51:38.237071+00:00"
+      "updated_at": "2026-12-27T17:28:39.325707+00:00"
     },
     "QMVIN022": {
       "name": "Spider-Man 2099 Vol.5 (Marvel Vintage)",
@@ -6157,10 +6157,10 @@
     "QMRIV001": {
       "name": "Marvel Rivals",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 99,
       "url": "https://tiendapanini.com.mx/marvel-rivals",
-      "updated_at": "2026-12-27T11:26:04.918359+00:00"
+      "updated_at": "2026-12-27T17:28:39.325707+00:00"
     },
     "QJSOA002": {
       "name": "Justice Society Of America Vol.02",
@@ -6173,10 +6173,10 @@
     "QFFHC003": {
       "name": "Fantastic Four Hickman Collection Vol.03",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 409,
       "url": "https://tiendapanini.com.mx/fantastic-four-hickman-collection-vol03",
-      "updated_at": "2026-12-03T16:51:38.237071+00:00"
+      "updated_at": "2026-12-27T17:28:39.325707+00:00"
     },
     "QMMNG003": {
       "name": "Thor, Son Of Asgard",
@@ -10165,10 +10165,10 @@
     "QASPI017": {
       "name": "The Amazing Spider-Man 17",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 79,
       "url": "https://tiendapanini.com.mx/the-amazing-spider-man-17",
-      "updated_at": "2026-12-08T13:41:37.878506+00:00"
+      "updated_at": "2026-12-27T17:28:39.325707+00:00"
     },
     "QKNTR001": {
       "name": "Knights Terror Miniserie",
@@ -11853,10 +11853,10 @@
     "QFLAS001": {
       "name": "FLASH VOL.01",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 309,
       "url": "https://tiendapanini.com.mx/flash-vol01",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-27T17:28:39.325707+00:00"
     },
     "QJLEA001": {
       "name": "JUSTICE LEAGUE VOL.01: LORDS OF CHAOS",
@@ -12445,10 +12445,10 @@
     "QASPI006": {
       "name": "THE AMAZING SPIDER-MAN (2023) #06",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 109,
       "url": "https://tiendapanini.com.mx/the-amazing-spider-man-2023-06",
-      "updated_at": "2026-12-08T02:38:27.559356+00:00"
+      "updated_at": "2026-12-27T17:28:39.325707+00:00"
     },
     "QXMEN008": {
       "name": "X-MEN (2023) VOL.08",
@@ -12829,10 +12829,10 @@
     "QAVEN001": {
       "name": "Avengers (2023) #01",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 79,
       "url": "https://tiendapanini.com.mx/avengers-2023-01",
-      "updated_at": "2026-11-25T14:20:31.863857+00:00"
+      "updated_at": "2026-12-27T17:28:39.325707+00:00"
     },
     "QAVSA001": {
       "name": "Avengers Salvajes Vol.01",
