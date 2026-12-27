@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T17:28:39.327264+00:00",
+  "last_updated": "2026-12-27T21:33:35.223244+00:00",
   "total_products": 1612,
   "products": {
     "QBRYO012": {
@@ -3893,10 +3893,10 @@
     "QASFL001V": {
       "name": "Absolute FlashVol.1 (Portada Variante Connecting)",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 149,
       "url": "https://tiendapanini.com.mx/absolute-flashvol1-portada-variante-connecting",
-      "updated_at": "2026-12-03T16:51:38.237071+00:00"
+      "updated_at": "2026-12-27T21:33:35.222060+00:00"
     },
     "QABWW001": {
       "name": "Absolute Wonder Woman Vol.1 (TPB)",
