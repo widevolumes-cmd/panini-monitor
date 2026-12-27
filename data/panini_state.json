@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T23:53:35.584333+00:00",
+  "last_updated": "2026-12-27T04:35:13.997699+00:00",
   "total_products": 1612,
   "products": {
     "QBRYO012": {
@@ -6157,10 +6157,10 @@
     "QMRIV001": {
       "name": "Marvel Rivals",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 99,
       "url": "https://tiendapanini.com.mx/marvel-rivals",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-27T04:35:13.996270+00:00"
     },
     "QJSOA002": {
       "name": "Justice Society Of America Vol.02",
