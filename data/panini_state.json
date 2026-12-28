@@ -1,7 +1,183 @@
 {
-  "last_updated": "2026-12-28T08:53:15.319079+00:00",
-  "total_products": 1612,
+  "last_updated": "2026-12-28T19:48:08.811991+00:00",
+  "total_products": 1634,
   "products": {
+    "QABMM001": {
+      "name": "Absolute Martian Manhunter Vol.1 (TPB)",
+      "publisher": "DC Comics",
+      "stock_status": "IN_STOCK",
+      "price": 249,
+      "url": "https://tiendapanini.com.mx/absolute-martian-manhunter-vol1-tpb",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QLANT011": {
+      "name": "Green Lantern Crossover Vol.11",
+      "publisher": "DC Comics",
+      "stock_status": "IN_STOCK",
+      "price": 159,
+      "url": "https://tiendapanini.com.mx/green-lantern-crossover-vol11",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QDCKO005": {
+      "name": "DC KO 5",
+      "publisher": "DC Comics",
+      "stock_status": "IN_STOCK",
+      "price": 159,
+      "url": "https://tiendapanini.com.mx/dc-ko-5",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QARKM001": {
+      "name": "Absolute Ark-M Special",
+      "publisher": "DC Comics",
+      "stock_status": "IN_STOCK",
+      "price": 89,
+      "url": "https://tiendapanini.com.mx/absolute-ark-m-special",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QASGA006": {
+      "name": "Absolute Green Arrow #6",
+      "publisher": "DC Comics",
+      "stock_status": "IN_STOCK",
+      "price": 89,
+      "url": "https://tiendapanini.com.mx/absolute-green-arrow-6",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QDCPK019": {
+      "name": "La Muerte Y Regreso De Superman",
+      "publisher": "DC Comics",
+      "stock_status": "IN_STOCK",
+      "price": 249,
+      "url": "https://tiendapanini.com.mx/la-muerte-y-regreso-de-superman",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QDOOM012": {
+      "name": "Dungeons Of Doom #2",
+      "publisher": "Marvel Comics",
+      "stock_status": "IN_STOCK",
+      "price": 89,
+      "url": "https://tiendapanini.com.mx/dungeons-of-doom-2",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QLIEN006": {
+      "name": "Alien VS. Capitán América",
+      "publisher": "Marvel Comics",
+      "stock_status": "IN_STOCK",
+      "price": 199,
+      "url": "https://tiendapanini.com.mx/alien-vs-capitan-america",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QMMSP002": {
+      "name": "Marvel Midnight Spider Man #2",
+      "publisher": "Marvel Comics",
+      "stock_status": "IN_STOCK",
+      "price": 89,
+      "url": "https://tiendapanini.com.mx/marvel-midnight-spider-man-2",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QMMCF002": {
+      "name": "Marvel Midnight Los Cuatro Fantasticos #2",
+      "publisher": "Marvel Comics",
+      "stock_status": "IN_STOCK",
+      "price": 89,
+      "url": "https://tiendapanini.com.mx/marvel-midnight-los-cuatro-fantasticos-2",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QMRPK007": {
+      "name": "Deadpool Kills The Marvel Universe",
+      "publisher": "Marvel Comics",
+      "stock_status": "IN_STOCK",
+      "price": 249,
+      "url": "https://tiendapanini.com.mx/deadpool-kills-the-marvel-universe",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QOAMA037": {
+      "name": "Marvel Zombies",
+      "publisher": "Marvel Comics",
+      "stock_status": "IN_STOCK",
+      "price": 1879,
+      "url": "https://tiendapanini.com.mx/marvel-zombies",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QVEPR001": {
+      "name": "Vertigo Presents 1",
+      "publisher": "DC Comics",
+      "stock_status": "IN_STOCK",
+      "price": 199,
+      "url": "https://tiendapanini.com.mx/vertigo-presents-1",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QULTS004": {
+      "name": "Ultimate Spider-Man Vol. 4",
+      "publisher": "Marvel Comics",
+      "stock_status": "IN_STOCK",
+      "price": 189,
+      "url": "https://tiendapanini.com.mx/ultimate-spider-man-vol-4",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QXMNN016": {
+      "name": "X-Men (2024) Vol.16",
+      "publisher": "Marvel Comics",
+      "stock_status": "IN_STOCK",
+      "price": 159,
+      "url": "https://tiendapanini.com.mx/x-men-2024-vol16",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QAFLA001": {
+      "name": "Absolute Flash TPB #1",
+      "publisher": "DC Comics",
+      "stock_status": "IN_STOCK",
+      "price": 249,
+      "url": "https://tiendapanini.com.mx/absolute-flash-tpb-1",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QMSTA002": {
+      "name": "Marvel Midnight X-Men #2",
+      "publisher": "Marvel Comics",
+      "stock_status": "IN_STOCK",
+      "price": 89,
+      "url": "https://tiendapanini.com.mx/marvel-midnight-x-men-2",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QAGRL001": {
+      "name": "Absolute Green Lantern TPB #1",
+      "publisher": "DC Comics",
+      "stock_status": "IN_STOCK",
+      "price": 249,
+      "url": "https://tiendapanini.com.mx/absolute-green-lantern-tpb-1",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QDPOO007": {
+      "name": "Deadpool Kills The Universe One Last Time",
+      "publisher": "Marvel Comics",
+      "stock_status": "IN_STOCK",
+      "price": 339,
+      "url": "https://tiendapanini.com.mx/deadpool-kills-the-universe-one-last-time",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QAMFA007": {
+      "name": "Marvel Masterworks Hulk",
+      "publisher": "Marvel Comics",
+      "stock_status": "IN_STOCK",
+      "price": 191,
+      "url": "https://tiendapanini.com.mx/marvel-masterworks-hulk",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QASPI047": {
+      "name": "The Amazing Spider-Man #47",
+      "publisher": "Marvel Comics",
+      "stock_status": "IN_STOCK",
+      "price": 89,
+      "url": "https://tiendapanini.com.mx/the-amazing-spider-man-47",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
+    "QDCFI001": {
+      "name": "DC Finest Red Skies #1",
+      "publisher": "DC Comics",
+      "stock_status": "IN_STOCK",
+      "price": 399,
+      "url": "https://tiendapanini.com.mx/dc-finest-red-skies-1",
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
+    },
     "QBRYO012": {
       "name": "Batman & Robin Year One #12",
       "publisher": "DC Comics",
@@ -434,6 +610,14 @@
       "url": "https://tiendapanini.com.mx/dc-ko-3",
       "updated_at": "2026-12-18T08:49:20.460669+00:00"
     },
+    "QDDOM001": {
+      "name": "Doctor Doom The Book Of Doom (Marvel Omnibus)",
+      "publisher": "Marvel Comics",
+      "stock_status": "IN_STOCK",
+      "price": 1999,
+      "url": "https://tiendapanini.com.mx/doctor-doom-the-book-of-doom-marvel-omnibus",
+      "updated_at": "2026-11-10T06:22:22.465407+00:00"
+    },
     "QDCKO003V1": {
       "name": "DC KO 3 Variante",
       "publisher": "DC Comics",
@@ -693,10 +877,10 @@
     "QASDC015": {
       "name": "Absolute Batman #15",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/absolute-batman-15",
-      "updated_at": "2026-12-10T17:13:42.623432+00:00"
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
     },
     "QSPNO005": {
       "name": "Spider-Man Noir #5",
@@ -877,10 +1061,10 @@
     "QOAMA039": {
       "name": "Daredevil Por Brian Michael Vol. 02 Bendis (Marvel Omnibus)",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 1099,
       "url": "https://tiendapanini.com.mx/daredevil-por-brian-michael-vol-02-bendis-marvel-omnibus",
-      "updated_at": "2026-12-03T16:51:38.237071+00:00"
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
     },
     "QMRPK004": {
       "name": "Marvel Zombies (Marvel Pocket)",
@@ -3829,10 +4013,10 @@
     "QASWW006": {
       "name": "Absolute Wonder Woman Vol.6",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/absolute-wonder-woman-vol6",
-      "updated_at": "2026-12-03T16:51:38.237071+00:00"
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
     },
     "QAVEN036V1": {
       "name": "Avengers Vol.36 (Variante Stitch Paco Medina)",
@@ -4077,10 +4261,10 @@
     "QDOOM002": {
       "name": "One World Under Doom Vol.2",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/one-world-under-doom-vol2",
-      "updated_at": "2026-12-05T08:30:38.836675+00:00"
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
     },
     "QFLAS009": {
       "name": "Flash Vol.4",
@@ -4101,10 +4285,10 @@
     "QDCPK012": {
       "name": "Wonder Woman Earth One (DC Pocket) Vol.1",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 249,
       "url": "https://tiendapanini.com.mx/wonder-woman-earth-one-dc-pocket-vol1",
-      "updated_at": "2026-12-05T08:30:38.836675+00:00"
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
     },
     "QDCSU016": {
       "name": "Superman Action Comics 7_Superstars",
@@ -6957,10 +7141,10 @@
     "QCTWM002": {
       "name": "Catwoman Vol.02",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 179,
       "url": "https://tiendapanini.com.mx/catwoman-vol02",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
     },
     "QCLSP002": {
       "name": "Superman Collection Vol.02: Up In The Sky",
@@ -12733,10 +12917,10 @@
     "QXMEN002": {
       "name": "X-MEN (2023) VOL.02",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 234,
       "url": "https://tiendapanini.com.mx/x-men-2023-vol02",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-28T19:48:08.810995+00:00"
     },
     "QOAMA001": {
       "name": "THE AMAZING SPIDER-MAN DE DAVID MICHELINIE Y TODD MCFARLANE(MARVEL OMNIBUS)",
@@ -12889,14 +13073,6 @@
       "price": 429,
       "url": "https://tiendapanini.com.mx/antes-de-la-tormenta",
       "updated_at": "2026-10-22T16:28:14.688780+00:00"
-    },
-    "QDDOM001": {
-      "name": "Doctor Doom The Book Of Doom (Marvel Omnibus)",
-      "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
-      "price": 1999,
-      "url": "https://tiendapanini.com.mx/doctor-doom-the-book-of-doom-marvel-omnibus",
-      "updated_at": "2026-11-10T06:22:22.465407+00:00"
     }
   }
 }
