@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T17:55:32.309540+00:00",
+  "last_updated": "2026-12-29T23:10:33.217238+00:00",
   "total_products": 1634,
   "products": {
     "QABMM001": {
@@ -1061,10 +1061,10 @@
     "QOAMA039": {
       "name": "Daredevil Por Brian Michael Vol. 02 Bendis (Marvel Omnibus)",
       "publisher": "Marvel Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 1099,
       "url": "https://tiendapanini.com.mx/daredevil-por-brian-michael-vol-02-bendis-marvel-omnibus",
-      "updated_at": "2026-12-29T17:55:32.306234+00:00"
+      "updated_at": "2026-12-29T23:10:33.216112+00:00"
     },
     "QMRPK004": {
       "name": "Marvel Zombies (Marvel Pocket)",
