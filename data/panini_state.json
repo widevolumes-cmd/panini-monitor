@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T23:10:33.217238+00:00",
+  "last_updated": "2026-12-30T03:34:05.752587+00:00",
   "total_products": 1634,
   "products": {
     "QABMM001": {
@@ -254,7 +254,7 @@
       "name": "Absolute Batman #16",
       "publisher": "DC Comics",
       "stock_status": "IN_STOCK",
-      "price": 159,
+      "price": 89,
       "url": "https://tiendapanini.com.mx/absolute-batman-16",
       "updated_at": "2026-12-18T08:49:20.460669+00:00"
     },
@@ -3021,10 +3021,10 @@
     "QASSM009": {
       "name": "Absolute Superman Vol.9",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 89,
       "url": "https://tiendapanini.com.mx/absolute-superman-vol9",
-      "updated_at": "2026-12-29T17:55:32.306234+00:00"
+      "updated_at": "2026-12-30T03:34:05.751442+00:00"
     },
     "QASPI040": {
       "name": "The Amazing Spider-Man #40",
@@ -3133,10 +3133,10 @@
     "QYMAN010": {
       "name": "Y The Last Man Vol.10",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 399,
       "url": "https://tiendapanini.com.mx/y-the-last-man-vol10",
-      "updated_at": "2026-11-17T19:37:09.594545+00:00"
+      "updated_at": "2026-12-30T03:34:05.751442+00:00"
     },
     "QASTA001": {
       "name": "The Amazing Spider-Man Un Nuevo Día",
@@ -5669,10 +5669,10 @@
     "QYMAN006": {
       "name": "Y The Last Man Vol.06",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 359,
       "url": "https://tiendapanini.com.mx/y-the-last-man-vol06",
-      "updated_at": "2026-10-22T16:28:14.688780+00:00"
+      "updated_at": "2026-12-30T03:34:05.751442+00:00"
     },
     "QXMNN001": {
       "name": "X-Men Vol.01",
@@ -8133,10 +8133,10 @@
     "QAVAM003": {
       "name": "American Vampire Vol.03",
       "publisher": "DC Comics",
-      "stock_status": "IN_STOCK",
+      "stock_status": "OUT_OF_STOCK",
       "price": 499,
       "url": "https://tiendapanini.com.mx/american-vampire-vol03",
-      "updated_at": "2026-12-05T17:29:34.135666+00:00"
+      "updated_at": "2026-12-30T03:34:05.751442+00:00"
     },
     "QBNRN001": {
       "name": "Batman & Robin Vol.01",
