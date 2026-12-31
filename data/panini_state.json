@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T06:00:17.625913+00:00",
+  "last_updated": "2026-12-31T14:18:02.749685+00:00",
   "total_products": 1634,
   "products": {
     "QABMM001": {
@@ -1261,10 +1261,10 @@
     "QPATT002": {
       "name": "Batman Dark Patterns #2",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 369,
       "url": "https://tiendapanini.com.mx/batman-dark-patterns-2",
-      "updated_at": "2026-12-30T23:59:51.053051+00:00"
+      "updated_at": "2026-12-31T14:18:02.747268+00:00"
     },
     "QMMUS055": {
       "name": "Spider Men II",
@@ -1317,10 +1317,10 @@
     "QBVIN024": {
       "name": "Batman De Grant Morrison Batman And Robin Must Die",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 419,
       "url": "https://tiendapanini.com.mx/batman-de-grant-morrison-batman-and-robin-must-die",
-      "updated_at": "2026-12-31T06:00:17.623438+00:00"
+      "updated_at": "2026-12-31T14:18:02.747268+00:00"
     },
     "QDCKO002": {
       "name": "DC KO 2",
@@ -8117,10 +8117,10 @@
     "QDLUX008": {
       "name": "Death Of Superman 30th",
       "publisher": "DC Comics",
-      "stock_status": "OUT_OF_STOCK",
+      "stock_status": "IN_STOCK",
       "price": 323,
       "url": "https://tiendapanini.com.mx/death-of-superman-30th",
-      "updated_at": "2026-12-31T06:00:17.623438+00:00"
+      "updated_at": "2026-12-31T14:18:02.747268+00:00"
     },
     "QBTMA016": {
       "name": "Batman #16",
